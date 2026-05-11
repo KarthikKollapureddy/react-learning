@@ -1,0 +1,9 @@
+.customButton{
+    background-color: #aa3bff;
+    color: #08060d;
+    width: 100px;
+    border-radius: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
